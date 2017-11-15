@@ -11,7 +11,7 @@ Barefoot Networks: Changhoon Kim, Jeongkeun Lee (Co-chair)
 VMware: Mukesh Hira (Co-chair)  
 Dell: Raja Jayakumar, Senthil Ganesan  
 ONF: Brian O'Connor  
-Postech: Jonghwan Hyin  
+Postech: Jonghwan Hyun  
 AT&T Tom Tofigh, Shyam Parekh  
 Alibaba: Jianwen Pi  
 
