@@ -6,7 +6,7 @@ Room 202, Packard Electrical Engineering Building, Stanford University
 
 * In-person  
 Cisco Systems: Andy Fingerhut  
-Mellanox: Albert Ross  
+Netcope Technologies: Albert Ross  
 Barefoot Networks: Changhoon Kim, Jeongkeun Lee (Co-chair)  
 VMware: Mukesh Hira (Co-chair)  
 Dell: Raja Jayakumar, Senthil Ganesan  
