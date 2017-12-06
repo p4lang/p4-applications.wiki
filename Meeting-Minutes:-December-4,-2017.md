@@ -50,6 +50,6 @@ Certain use-cases would require reporting of logical port IDs (e.g. tunnel ID), 
 
 # Next Steps
 
-Telemetry dataplane specification and report format draft specification will be moved to p4lang/p4-applications repository in .mdk format. 
-Communication over the mailing list and GitHub will continue. We will skip the working group meeting in second half of December as many people may be taking time off for the holidays. 
-Next working group meeting will be held in the first week of January 2018. We shall discuss any issues around the dataplane specification, and move on to a presentation on [telemetry report formats](https://github.com/p4lang/p4-spec/blob/master/applications/telemetry/DRAFT_Telemetry_Report_Format.pdf).
+* Telemetry dataplane specification and report format draft specification will be moved to p4lang/p4-applications repository in .mdk format. 
+* Communication over the mailing list and GitHub will continue. We will skip the working group meeting in second half of December as many people may be taking time off for the holidays. 
+* Next working group meeting will be held in the first week of January 2018. We shall discuss any issues around the dataplane specification, and move on to a presentation on [telemetry report formats](https://github.com/p4lang/p4-spec/blob/master/applications/telemetry/DRAFT_Telemetry_Report_Format.pdf).
