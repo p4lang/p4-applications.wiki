@@ -17,7 +17,7 @@ Postech: Jonghwan Hyun
 * Remote attendees:
 
    
-Cisco Systems: Mario Baldi 
+Cisco Systems: Mario Baldi  
 Mellanox: Alan Lo  
 Xilinx: Gordon Brebner, Robert Halstead  
 Netsia: Serkant  
