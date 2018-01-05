@@ -7,7 +7,7 @@
 * In-person: 
  
 Barefoot Networks: Jeongkeun Lee, Mickey Spiegel    
-VMware: Mukesh Hira  
+VMware: Mukesh Hira    
 Dell: Raja Jayakumar, Senthil Ganesan  
 Cisco Systems: Rajesh Sharma 
 Netronome: Bapi Vinnakota  
@@ -18,9 +18,9 @@ Postech: Jonghwan Hyun
 
    
 Cisco Systems: Mario Baldi 
-Mellanox: Alan Lo 
-Xilinx: Gordon Brebner, Robert Halstead 
-Netsia: Serkant 
+Mellanox: Alan Lo  
+Xilinx: Gordon Brebner, Robert Halstead  
+Netsia: Serkant  
 
 # Slides
 
