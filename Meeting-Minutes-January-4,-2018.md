@@ -9,7 +9,7 @@
 Barefoot Networks: Jeongkeun Lee, Mickey Spiegel    
 VMware: Mukesh Hira    
 Dell: Raja Jayakumar, Senthil Ganesan  
-Cisco Systems: Rajesh Sharma 
+Cisco Systems: Rajesh Sharma  
 Netronome: Bapi Vinnakota  
 Alibaba: Jianwen Pi  
 Postech: Jonghwan Hyun 
