@@ -47,7 +47,9 @@ Rajesh Sharma from Cisco Systems presented use of IP Header options field to ind
 
 ### Use of a probe marker
 
-Heidi Ou from Alibaba presented use of a 64-bit probe marker following Layer 4 header, to indicate presence of INT metadata. The 64-bit magic value may be made configurable per deployment. This approach was implemented by an ASIC vendor based on an IETF draft (now expired), and used by Alibaba in their initial testing. This is a good approach, with the only concern being the possibility of the magic value colliding with real application data for an application flow that is not being monitored. INT transit hops would end up mishandling such traffic and potentially causing the specific application to break. Heidi's slides may be accessed [here](https://github.com/p4lang/p4-applications/blob/master/meeting_slides/2018_01_18_INT_native_using_probe_marker.pdf).
+Heidi Ou from Alibaba presented use of a 64-bit probe marker following Layer 4 header, to indicate presence of INT metadata. Heidi's slides may be accessed [here](https://github.com/p4lang/p4-applications/blob/master/meeting_slides/2018_01_18_INT_native_using_probe_marker.pdf).
+
+The 64-bit magic value may be made configurable per deployment. This approach was implemented by an ASIC vendor based on an IETF draft (now expired), and used by Alibaba in their initial testing. This is a good approach. The only concern is that in the rare event that the magic value collides with real application data for an application flow at the same location in the packet, INT transit hops would end up mishandling such traffic and potentially cause the application to break. 
 
 # Next Steps
 
