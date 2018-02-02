@@ -65,4 +65,4 @@ Mickey Spiegel has proposed edits to the report format specification, modifying 
 # Next Steps
 
 * Please post comments/concerns on open issues or pull requests. We will incorporate comments over the next week, and merge the pull requests on Friday Feb 9 if no significant concerns are brought up.
-* Next bi-weekly meeting will be on Feb 15, 2018, 10 am to 11:30 am. Meeting location and agenda will be announced over the meeting list closer to the meeting date.
+* Next bi-weekly meeting will be on Thursday Feb 15, 2018, 10 am to 11:30 am. Meeting location and agenda will be announced over the meeting list closer to the meeting date.
