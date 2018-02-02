@@ -40,15 +40,17 @@ In the event that an INT source is running a newer version than a particular INT
 
 ## [Impact of INT on Path MTU](https://github.com/p4lang/p4-applications/issues/3)
 
-Current version of the dataplane specification touches very briefly on handling of packet size growth with INT, and impact on MTU configuration. Mukesh Hira presented [modifications to the specification](https://github.com/p4lang/p4-applications/pull/12) to elaborate on this. The proposal is to recommend configuration of a MTU differential between links preceding the INT source and links between INT source and sink. Optionally, instead of requiring a hard MTU differential, INT switches may aid in dynamic path MTU discovery by sending ICMP unreachable / ICMPv6 Packet too big message to the source.
+Current version of the dataplane specification touches very briefly on handling of packet size growth with INT, and impact on MTU configuration. Mukesh Hira presented [modifications to the specification](https://github.com/p4lang/p4-applications/pull/12) to elaborate on this. 
 
-A new “MTU exceeded” bit is added to the INT header to indicate that one or more INT hops did not append INT metadata to the packet because doing so would have caused the packet to exceed egress link MTU (each INT hop at which this occurs sets this bit)
+The proposal is to recommend configuration of a MTU differential between links preceding the INT source and links between INT source and sink. Optionally, instead of requiring a hard MTU differential, INT switches may aid in dynamic path MTU discovery by sending ICMP unreachable / ICMPv6 Packet too big message to the source.
 
-The proposal also suggested that the switch at which “MTU exceeded” event occurred sends a report to the monitoring engine if it does not implement the optional feature of sending ICMP message back to the source. This would simplify identification of the switch(es) at which MTU settings need to be examined. However, this was deemed to be an overkill. The group agreed to require the bare minimum, i.e. setting the M bit in the header, leaving it up to the network operator to troubleshoot MTU settings if the monitoring engine receives INT reports with M bit set.
+A new “MTU exceeded” bit is added to the INT header to indicate that one or more INT hops did not append INT metadata to the packet because doing so would have caused the packet to exceed egress link MTU (obviously with a single bit only an indication of the event occurring at one or more hops can be encoded, which exact hops the event occurred at, or how many hops the event occurred at cannot be encoded).
 
-The group also agreed that requiring INT switches to fragment packets (with clear DF bit in Pv4 header) in order to be able to add INT metadata would be an overkill.
+The proposal also suggested that the switch at which “MTU exceeded” event occurred sends a report to the monitoring engine if it does not implement the optional feature of sending ICMP message back to the source. This would simplify identification of the switch(es) at which MTU settings need to be examined. However, this was deemed to be too heavy. The group agreed to require the bare minimum, i.e. setting the M bit in the header, leaving it up to the network operator to troubleshoot MTU settings if the monitoring engine receives INT reports with M bit set.
 
-Action item: Mukesh Hira to amend his pull request based on the discussion.
+The group also agreed that requiring INT switches to fragment packets (with clear DF bit in Pv4 header) in order to be able to add INT metadata would be too heavy.
+
+Action item: Mukesh to amend his pull request based on the discussion.
 
 ## [Mechanism for discovering units of metadata reported by INT switches](https://github.com/p4lang/p4-applications/issues/15)
 
