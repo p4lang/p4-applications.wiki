@@ -16,7 +16,7 @@ AT&T - Kenneth Duel, Shyam Parekh
 Barefoot Networks - Arkadiy Shapiro  
 Dell - Raja Jayakumar, Senthil Ganesan  
 Ixia - Chris Sommers  
-Marvell - Tal Mizrahi  
+Marvell - Tal Mizrahi, Vitaly Vovnoboy  
 Netcope - Albert Ross  
 Netone - Yuki  
 Netronome - Bapi Vinnakota  
