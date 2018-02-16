@@ -6,22 +6,22 @@
 
 * In-person:   
   
-Alibaba - Heidi Ou  
-Barefoot Networks - Jeongkeun Lee, Mickey Spiegel  
-Netronome - Bapi Vinnakota   
-VMware - Mukesh Hira    
+Alibaba: Heidi Ou  
+Barefoot Networks: Jeongkeun Lee, Mickey Spiegel  
+Netronome: Bapi Vinnakota   
+VMware: Mukesh Hira    
  
 * Remote attendees:   
   
-AT&T - Shyam Parekh  
-Barefoot Networks - Arkadiy Shapiro, Roberto Mari  
-Cisco Systems - Andy Fingerhut  
-Dell - Anoop Ghanwani, Senthil Ganesan  
-Ixia - Chris Sommers  
-Marvell - Tal Mizrahi, Gidi Navon  
-Netsia - Serkant Uluderya  
-POSTECH - Jonghwan Hyun  
-Surfnet - Ronald Vanderpol  
+AT&T: Shyam Parekh  
+Barefoot Networks: Arkadiy Shapiro, Roberto Mari  
+Cisco Systems: Andy Fingerhut  
+Dell: Anoop Ghanwani, Senthil Ganesan  
+Ixia: Chris Sommers  
+Marvell: Tal Mizrahi, Gidi Navon  
+Netsia: Serkant Uluderya  
+POSTECH: Jonghwan Hyun  
+Surfnet: Ronald Vanderpol  
 Xilinx: Robert Halstead  
 
 
