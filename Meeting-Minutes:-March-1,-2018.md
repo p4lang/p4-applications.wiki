@@ -30,13 +30,13 @@ JK Lee presented proposed edits to allow use of DSCP bits for indicating presenc
 
 The group agreed to add checksum complement metadata field. This should be the last metadata inserted at each hop. INT source indicates whether each transit hop adds checksum complement metadata. Two options were evaluated for this indication - 
 
-(1) Using the last bit in the current 16-bit instruction bit mask so that checksum complement remains the last metadata even as we use more reserved instruction bits in the future. If we expand the instruction bit mask beyond 16 bits in a certain version, that would break backward compatibility anyway and at that point we can relocate the checksum complement bit to the new last instruction bit. 
+(1) Using the last bit in the current 16-bit instruction bit mask so that checksum complement remains the last metadata even as we use more reserved instruction bits in the future. If we expand the instruction bit mask beyond 16 bits in a certain version, that would break backward compatibility anyway and at that point we can relocate the checksum complement bit to the new last instruction bit.   
 (2) Using a flag outside the instruction bit mask, each transit hop inspects this flag and if it is set, inserts checksum complement metadata at the end of the metadata stack. This makes checksum complement option independent of the instruction bit mask ensuring that checksum complement will always be the last metadata regardless of how the instruction bit mask changes over versions.
 
 The group preferred option 1, as this indication is inherently an instruction bit. Also, a transit hop should ideally parse a contiguous set of bits for the metadata to be inserted.
 
 Couple of questions were raised - 
-(1) Should we reserve a 32-bit instruction bit mask and use the last of 32 bits for checksum complement metadata to reduce the likelihood that we will run out of instruction bit space in the foreseeable future.
+(1) Should we reserve a 32-bit instruction bit mask and use the last of 32 bits for checksum complement metadata to reduce the likelihood that we will run out of instruction bit space in the foreseeable future.  
 (2) Should the INT source also be able to indicate to transit hops that Layer 4 checksum is not being used at all and that transit hops neither need to update the Layer 4 checksum nor compute a checksum complement metadata value (e.g. when INT source is a VXLAN tunnel endpoint). Could INT transit hops simply infer this by seeing a zero Layer 4 checksum? 
 
 ## [Reporting Logical Ports in INT metadata](https://github.com/p4lang/p4-applications/issues/2)
