@@ -6,7 +6,7 @@
 
 * In-person:   
 
-Barefoot Networks - Jeongkeun Lee, Mickey Spiegel   
+Barefoot Networks - Jeongkeun Lee, Mickey Spiegel  
 VMware - Mukesh Hira  
  
 * Remote attendees:   
