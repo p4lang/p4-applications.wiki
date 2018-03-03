@@ -14,7 +14,7 @@ VMware - Mukesh Hira
 Cisco Systems:  Mario Baldi  
 Dell : Anoop Ghanwani, Senthil Ganesan  
 Mellanox : Alan Lo  
-Netronome: Bapi Vinnakota  
+Netronome: Bapi Vinnakota  
 Postech: Jonghwan Hyun  
 UFRGS: Jonatas Marques  
 
