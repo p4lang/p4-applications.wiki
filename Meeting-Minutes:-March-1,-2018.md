@@ -35,7 +35,7 @@ The group agreed to add checksum complement metadata field. This should be the l
 
 The group preferred option 1, as this indication is inherently an instruction bit. Also, a transit hop should ideally parse a contiguous set of bits for the metadata to be inserted.
 
-Couple of questions were raised - 
+Couple of questions were raised -  
 (1) Should we reserve a 32-bit instruction bit mask and use the last of 32 bits for checksum complement metadata to reduce the likelihood that we will run out of instruction bit space in the foreseeable future.  
 (2) Should the INT source also be able to indicate to transit hops that Layer 4 checksum is not being used at all and that transit hops neither need to update the Layer 4 checksum nor compute a checksum complement metadata value (e.g. when INT source is a VXLAN tunnel endpoint). Could INT transit hops simply infer this by seeing a zero Layer 4 checksum? 
 
