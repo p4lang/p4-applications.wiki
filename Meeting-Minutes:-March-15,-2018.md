@@ -1,6 +1,6 @@
 # Meeting Time and Location
 
-10 am to 11:30 am PDT (GMT - 7), Barefoot Networks, 4750 Patrick Henry Dr, Santa Clara, CA 95054
+10 am to 11:30 am PDT (GMT - 7), Dell EMC, 5450 Great America Parkway, Santa Clara, CA 95054
 
 # Attendees
 
