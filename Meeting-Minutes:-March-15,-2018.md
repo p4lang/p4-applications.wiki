@@ -6,7 +6,7 @@
 
 Alibaba: Jianwen Pi  
 AT&T: Shyam Parekh  
-Barefoot Networks: Arkadiy Shapido, Jeongkeun Lee, Mickey Spiegel, Milad Sharif, Roberto Mari  
+Barefoot Networks: Arkadiy Shapiro, Jeongkeun Lee, Mickey Spiegel, Milad Sharif, Roberto Mari  
 Cisco Systems:  Mario Baldi  
 Dell : Anoop Ghanwani, Raja Jayakumar, Senthil Ganesan  
 IXIA: Chris Sommers  
