@@ -27,9 +27,7 @@ use cases. The data plane specification continues to define two types of INT hea
   
 # Presentation on Netcache 
 
-Xiaozhou Li presented a novel application of programmable data planes: Netcache, a high performance in-network key-value cache.
-  
-This post is to be updated with a link to Xiaozhou’s slides.
+Xiaozhou Li presented a novel application of programmable data planes: Netcache, a high performance in-network key-value cache. Presentation slides can be found [here](https://github.com/p4lang/p4-applications/blob/master/meeting_slides/2018_03_29_NetCache.pdf)
   
 # Next Steps  
   
