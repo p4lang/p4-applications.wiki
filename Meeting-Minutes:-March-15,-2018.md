@@ -42,8 +42,6 @@ Action item: Mickey to follow up on above comments and concerns.
 Milad Sharif from Barefoot Networks presented an overview of IPv6 Segment Routing, applicability of Programmable Dataplanes and P4. While the technology and interoperability is being standardized in IETF, the P4 applications working group may be a good forum to work on reference P4 implementations of IPv6 Segment Routing Source/Endpoints.  
   
 Milad's slides can be found [here](https://github.com/p4lang/p4-applications/blob/master/meeting_slides/2018_03_15_SRV6.pdf)
-
-This post is to be updated with a link to Milad’s slides.
   
 # Next Steps  
   
