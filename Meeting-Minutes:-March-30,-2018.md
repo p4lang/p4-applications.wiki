@@ -14,8 +14,8 @@ VMware - Mukesh Hira
 
 # Discussion on Network Telemetry Specifications
   
-Using an IPv4 option to indicate presence of INT metadata will be addressed after version 1.0
-Opaque reports / Extension reports will be handled after version 1.0
+* Using an IPv4 option to indicate presence of INT metadata will be addressed after version 1.0
+* Opaque reports / Extension reports will be handled after version 1.0
  
 Following changes were reviewed and approved for inclusion in version 1.0:
 * Mickey Spiegel proposed removal of details, examples of destination type reports and piggybacked metadata as this was
