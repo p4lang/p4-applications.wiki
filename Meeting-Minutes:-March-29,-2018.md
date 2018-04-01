@@ -5,11 +5,12 @@
 # Attendees
 
 AT&T: Shyam Parekh  
-Barefoot Networks: Jeongkeun Lee, Mickey Spiegel, Xiaozhou Li  
+Barefoot Networks: Arkadiy Shapiro, Jeongkeun Lee, Mickey Spiegel, Xiaozhou Li  
 Cisco Systems:  Mario Baldi  
 Dell : Anoop Ghanwani  
 IXIA: Chris Sommers  
 Marvell: Tal Mizrahi  
+Netcope: Petr Kastovsky  
 VMware - Mukesh Hira  
 
 # Discussion on Network Telemetry Specifications
