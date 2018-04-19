@@ -3,27 +3,20 @@
 10 am to 11:30 am PST (GMT - 8), Barefoot Networks, 4750 Patrick Henry Dr, Santa Clara, CA 95054
 
 # Attendees
-
-* In-person:   
   
 Alibaba: Heidi Ou  
-Barefoot Networks: Jeongkeun Lee, Mickey Spiegel  
-Netronome: Bapi Vinnakota   
-VMware: Mukesh Hira    
- 
-* Remote attendees:   
-  
 AT&T: Shyam Parekh  
-Barefoot Networks: Arkadiy Shapiro, Roberto Mari  
+Barefoot Networks: Jeongkeun Lee, Mickey Spiegel, Arkadiy Shapiro, Roberto Mari  
 Cisco Systems: Andy Fingerhut  
 Dell: Anoop Ghanwani, Senthil Ganesan  
 Ixia: Chris Sommers  
 Marvell: Tal Mizrahi, Gidi Navon  
+Netronome: Bapi Vinnakota   
 Netsia: Serkant Uluderya  
 POSTECH: Jonghwan Hyun  
 Surfnet: Ronald Vanderpol  
+VMware: Mukesh Hira  
 Xilinx: Robert Halstead  
-
 
 # Discussion
 
