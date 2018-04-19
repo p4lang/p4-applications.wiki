@@ -4,18 +4,13 @@
 
 # Attendees
 
-* In-person:   
-
-Dell: Raja Jayakumar, Senthil Ganesan  
-Netcope: Albert Ross, Petr Kastovsky   
 Barefoot Networks: Jeongkeun Lee, Changhoon Kim, Mickey Spiegel   
-
-* Remote over Google Hangouts:   
- 
 Cisco Systems: Andy Fingerhut   
-Dell: Anoop Ghanwani   
-Technion: Itzik Ashken  
+Dell: Raja Jayakumar, Senthil Ganesan, Anoop Ghanwani  
+Netcope: Albert Ross, Petr Kastovsky   
 ONF: Carmelo Cascone   
+Technion: Itzik Ashken   
+VMware: Mukesh Hira  
 
 # Slides
 
