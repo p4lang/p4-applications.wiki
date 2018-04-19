@@ -4,26 +4,19 @@
 
 # Attendees
 
-* In-person:   
-
-Barefoot Networks - Jeongkeun Lee, Mickey Spiegel  
-Marvell - Gidi Navon  
-VMware - Mukesh Hira  
- 
-* Remote attendees:   
-
 AT&T - Kenneth Duel, Shyam Parekh  
-Barefoot Networks - Arkadiy Shapiro  
+Barefoot Networks - Jeongkeun Lee, Mickey Spiegel, Arkady Shapiro  
 Dell - Raja Jayakumar, Senthil Ganesan  
 Ixia - Chris Sommers  
-Marvell - Tal Mizrahi, Vitaly Vovnoboy  
+Marvell - Gidi Navon, Tal Mizrahi, Vitaly Vovnoboy  
 Netcope - Albert Ross  
 Netone - Yuki  
 Netronome - Bapi Vinnakota  
 Netsia - Madhu Kashyap  
 Surfnet - Ronald Vanderpol  
 UFRGS - Jonatas Marques  
-
+VMware - Mukesh Hira  
+ 
 # Discussion
 
 No slides were presented at this meeting. The discussion focused on closing on the following open issues -
