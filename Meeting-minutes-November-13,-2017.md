@@ -4,23 +4,18 @@ Room 202, Packard Electrical Engineering Building, Stanford University
 
 # Attendees
 
-* In-person  
-Cisco Systems: Andy Fingerhut  
-Netcope Technologies: Albert Ross  
-Barefoot Networks: Changhoon Kim, Jeongkeun Lee (Co-chair)  
-VMware: Mukesh Hira (Co-chair)  
+Alibaba: Jianwen Pi  
+AT&T Tom Tofigh, Shyam Parekh  
+Barefoot Networks: Changhoon Kim, Jeongkeun Lee  
+Cisco Systems: Andy Fingerhut, Rajesh Sharma, Mario Baldi, Matthew Massey, Andy Keep  
 Dell: Raja Jayakumar, Senthil Ganesan  
+IXIA Communications: Chris Sommers  
+Mellanox: Alan Lo  
+Netcope Technologies: Albert Ross  
 ONF: Brian O'Connor  
 Postech: Jonghwan Hyun  
-AT&T Tom Tofigh, Shyam Parekh  
-Alibaba: Jianwen Pi  
-
-* Remote over Webex:  
-Cisco Systems: Rajesh Sharma, Mario Baldi, Matthew Massey, Andy Keep  
-Mellanox: Alan Lo  
-IXIA Communications: Chris Sommers  
+VMware: Mukesh Hira  
 Xilinx: Gordon Brebner  
-
 
 # Slides
 Slide deck from the meeting can be found [here](https://github.com/p4lang/p4-applications/blob/master/meeting_slides/2017_11_13.pdf)
