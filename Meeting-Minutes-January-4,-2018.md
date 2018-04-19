@@ -7,19 +7,15 @@
 * In-person: 
  
 Barefoot Networks: Jeongkeun Lee, Mickey Spiegel    
-VMware: Mukesh Hira    
+Cisco Systems: Rajesh Sharma, Mario Baldi  
 Dell: Raja Jayakumar, Senthil Ganesan  
-Cisco Systems: Rajesh Sharma  
+Mellanox: Alan Lo  
 Netronome: Bapi Vinnakota  
+Netsia: Serkant  
 Alibaba: Jianwen Pi  
 Postech: Jonghwan Hyun 
-
-* Remote attendees:
-   
-Cisco Systems: Mario Baldi  
-Mellanox: Alan Lo  
+VMware: Mukesh Hira     
 Xilinx: Gordon Brebner, Robert Halstead  
-Netsia: Serkant  
 
 # Slides
 
