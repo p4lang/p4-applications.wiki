@@ -3,9 +3,7 @@
 10 am to 11:30 am, Dell-EMC, 5450 Great America Parkway, Santa Clara, CA 95054
  
 # Attendees 
- 
-* In-person: 
- 
+  
 Barefoot Networks: Jeongkeun Lee, Mickey Spiegel    
 Cisco Systems: Rajesh Sharma, Mario Baldi  
 Dell: Raja Jayakumar, Senthil Ganesan  
