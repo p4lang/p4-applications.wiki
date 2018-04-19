@@ -4,23 +4,17 @@
 
 # Attendees
 
-* In-person:   
-
-Barefoot Networks - Jeongkeun Lee, Mickey Spiegel, Prem Jonnalogadda  
-VMware - Mukesh Hira  
-Netronome - Bapi Vinnakota  
 Alibaba - Heidi Ou  
-
-* Remote over Google Hangouts:   
- 
-Netcope - Albert Ross, Petr Kastovsky  
-Dell - Anoop  Ghanwani  
-Cisco - Benoit Claise, James Coole, Mario Baldi, Rajesh Sharma  
-Bell Canada - Daniel Berner  
-POSTECH - Jonghwan Hyun  
-Barefoot - Arkadiy Shapiro, Robert Soule  
 AT&T - Kenneth Duel, Steven Monetti, Shyam Parekh, Tzuu-yi Wang   
-
+Barefoot Networks - Jeongkeun Lee, Mickey Spiegel, Prem Jonnalogadda, Arkadiy Shapiro, Robert Soule   
+Bell Canada - Daniel Berner  
+Cisco - Benoit Claise, James Coole, Mario Baldi, Rajesh Sharma  
+Dell - Anoop  Ghanwani  
+Netcope - Albert Ross, Petr Kastovsky  
+Netronome - Bapi Vinnakota  
+POSTECH - Jonghwan Hyun  
+VMware - Mukesh Hira  
+ 
 # Release Versioning
 
 INT and Report format specifications as of the meeting date on January 18, 2018 were declared as version 0.5. Next revision will be v1.0, encompassing changes under discussion in the working group. Details regarding this versioning may be found [here](https://github.com/p4lang/p4-applications/blob/master/meeting_slides/2018_01_18_releasing_v0_5.pdf).
