@@ -23,7 +23,10 @@ We are incorporating some last-minute editorial comments from Michael Orr @ Inte
 
 Slides used by Mukesh & JK to drive an open discussion on future directions of the working group can be found [here](https://github.com/p4lang/p4-applications/blob/master/meeting_slides/2018_04_19.pdf).
 
-There was an excellent discussion on potential P4 applications of interest to working group members. AT&T mentioned that they would like to explore applicability of P4 and programmable data planes to 5G Network Slicing. AT&T and Netronome brought up another class of applications that required buffering packets, delaying transmission and/or acting on a group of packets. They pointed out that the P4 switch architecture and language lack proper support for such applications. 
+There was an excellent discussion on potential P4 applications of interest to working group members. 
+* Applicability of P4 and programmable data planes to 5G Network Slicing. 
+* It was pointed out that the P4 switch architecture and language lack proper support for applications that require buffering of packets for the purpose of delaying transmission and/or acting on a group of packets. 
+* Autonomous networks: Can INT enable Deep Learning and autonomous responses to network events? What extensions/capabilities are required in INT for this?
   
 # Presentation on P4 activities at ONF 
 
