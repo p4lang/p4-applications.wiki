@@ -27,7 +27,7 @@ Mukesh Hira from VMware presented use of INT for performing congestion-aware net
   
 # Alternative frame format proposal
 
-Michael Orr from Intel presented his experience from Openflow standardization process, and presented a proposal for carrying INT metadata using a flexible frame format that
+Michael Orr from Intel presented his experience from Openflow standardization process, and a proposal for carrying INT metadata using a flexible frame format that
 * Allows for carrying any metadata, including vendor/operator proprietary metadata
 * Uses an owner ID in INT headers, with owner ID to metadata semantic mapping known to INT monitor via out-of-band mechanism
 * Allows for metadata to be introduced on an "experimental" basis before being widely adopted into the standard
