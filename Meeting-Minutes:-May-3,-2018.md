@@ -23,7 +23,7 @@ The INT data plane specification only contains reference code snippets for a tra
 
 # Network Load Balancing Use-cases for INT
 
-Mukesh Hira from VMware presented use of INT for performing congestion-aware network load balancing in data center networks. This is an example of using INT for closed loop systems, in contrast to monitoring/troubleshooting use-cased discussed so far in the working group. Slides can be found [here](https://github.com/p4lang/p4-applications/blob/master/meeting_slides/2018_05_03_Network_Load_Balancing.pdf)
+Mukesh Hira from VMware presented use of INT for performing congestion-aware network load balancing in data center networks. This is an example of using INT for closed loop systems, in contrast to monitoring/troubleshooting use-cases discussed so far in the working group. Slides can be found [here](https://github.com/p4lang/p4-applications/blob/master/meeting_slides/2018_05_03_Network_Load_Balancing.pdf)
   
 # Alternative frame format proposal
 
