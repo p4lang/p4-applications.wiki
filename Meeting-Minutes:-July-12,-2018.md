@@ -16,7 +16,7 @@ VMware: Mukesh Hira
 # [INT Metadata Semantics](https://github.com/p4lang/p4-applications/pull/48)
 Mickey Spiegel presented a revised commit for INT metadata semantics YANG model, incorporating a bunch of feedback from the previous meeting. Although there are still some open areas, the plan is that Mickey will commit the current YANG model to the p4-applications repository as a start. The model would be refined subsequently. Open items and discussions with respect to the model so far would be captured as comments in the YANG model or under the GitHub pull request.
 
-# [INT for IPv6]
+# INT for IPv6
 Ramesh Sivakolundu presented a proposal to carry INT metadata header and stack under IPv6 hop-by-hop options. There is a similar effort in the IETF IOAM working group. However, there are some concerns -
 * Currently, IPv6 hop-by-hop extension header can only be inserted by the traffic source. This needs to be relaxed so that a network switch acting as an INT source can insert hop-by-hop extension header. There are other use cases such as IPv6 segment routing that also require this condition to be relaxed.
 * Could INT cause the IPv6 header to grow beyond parsing depths of network elements that need to process headers beyond the INT hop-by-hop header.
