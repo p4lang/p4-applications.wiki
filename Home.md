@@ -2,6 +2,7 @@ Welcome to the p4-applications wiki!
 
 # Meeting Minutes  
 
+* [October 4, 2018](https://github.com/p4lang/p4-applications/wiki/Meeting-minutes:-October-4,-2018)
 * [September 20, 2018](https://github.com/p4lang/p4-applications/wiki/Meeting-minutes:-September-20,-2018)
 * [September 6, 2018](https://github.com/p4lang/p4-applications/wiki/Meeting-minutes:-September-6,-2018)
 * [August 16, 2018](https://github.com/p4lang/p4-applications/wiki/Meeting-minutes:-August-16,-2018)
