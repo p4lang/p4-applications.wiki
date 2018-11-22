@@ -11,9 +11,8 @@ Surfnet: Ronald Vanderpol
 Università della Svizzera italiana: Robert Soule  
 VMware: Mukesh Hira  
 
-# In-network consensus for Non-volatile Memory
-Robert Soule gave an excellent presentation on his team's work on an in-network implementation of ABD consensus protocol, adapted for use with Storage Class Memory. Link to Robert's slides will be posted soon.
-
+# [In-network consensus for Non-volatile Memory](https://github.com/p4lang/p4-applications/blob/master/meeting_slides/2018_11_15_ABD_Consensus.pdf)
+Robert Soule gave an excellent presentation on his team's work on an in-network implementation of ABD consensus protocol, adapted for use with Storage Class Memory. Robert's slide deck for this presentation is available [here](https://github.com/p4lang/p4-applications/blob/master/meeting_slides/2018_11_15_ABD_Consensus.pdf)
 
 # [Egress Buffer Occupancy](https://github.com/p4lang/p4-applications/pull/55)
 In the context of this pull-request, the working group also looked at the requirement of reporting queue and buffer thresholds. It was decided to use a single instruction bit for reporting both egress buffer occupancy and egress buffer threshold. Similarly, the meaning of egress queue occupancy instruction bit would be expanded to collect both queue occupancy and queue threshold. Each switch would communicate out-of-band with the monitoring engine to define the exact semantics of information reported, the telemetry YANG model would address this. Ramesh will modify the specification and YANG model accordingly.
