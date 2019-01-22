@@ -23,5 +23,5 @@ With the restriction that IPv6 extension header can only be added by the traffic
 The current version of the YANG model was an excellent start by Mickey Spiegel, but it needs to be refined to precisely define format and units for different metadata. A 90-minute working group meeting wouldn't suffice to do a deep dive and discuss necessary refinements to the YANG model. A longer dedicated meeting 9 am to 1 pm was proposed for this purpose. We are targeting having this meeting on Thursday February 21. Ramesh and Mickey have volunteered to go through the YANG model in detail and come up with a list of items that need to be addressed.
   
 # Next Steps  
-### Next meeting would be held on Thursday February 7, 2019 at the same time 10 to 11:30 am Pacific Time.
-### Tentatively a longer meeting on Thursday February 21, 2019 to discuss details of Yang model
+* Next meeting would be held on Thursday February 7, 2019 at the same time 10 to 11:30 am Pacific Time.
+* Tentatively a longer meeting on Thursday February 21, 2019 to discuss details of Yang model
