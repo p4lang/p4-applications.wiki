@@ -22,4 +22,5 @@ Welcome to the p4-applications wiki!
 * [January 18, 2018](https://github.com/p4lang/p4-applications/wiki/Meeting-minutes:-January-18,-2018)
 * [January 4, 2018](https://github.com/p4lang/p4-applications/wiki/Meeting-Minutes-January-4,-2018)
 * [December 4, 2017](https://github.com/p4lang/p4-applications/wiki/Meeting-Minutes:-December-4,-2017)
-* [November 13, 2017](https://github.com/p4lang/p4-applications/wiki/Meeting-minutes-November-13,-2017)  
+* [November 13, 2017](https://github.com/p4lang/p4-applications/wiki/Meeting-minutes-November-13,-2017) 
+* [January 18, 2019](https://github.com/p4lang/p4-applications/wiki/Meeting-minutes:-January-18,-2019) 
