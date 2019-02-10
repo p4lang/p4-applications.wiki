@@ -13,7 +13,7 @@ Dataplane telemetry poses interoperability challenges in two areas:
 1. interop between reporting switches and report collectors, needed regardless of INT vs postcard
 1. interop between switches, needed for INT
 
-The group agreed upon that the community/industry has spent too much efforts on the 2nd issue; and also agree that postcard is a good approach that simplifies the problem. Postcard needs to worry only about the 1st issue, which the WG is addressing with the YANG model.
+The group agreed that the community/industry has spent too much efforts on the 2nd issue; and also agree that postcard is a good approach that simplifies the problem. Postcard needs to worry only about the 1st issue, which the WG is addressing with the YANG model.
 
 One missing piece that the WG is not handling today is configuration. Postcard requires a big role of configuration since all the switches in the forwarding path should be configured to generate postcard reports in a consistent way so that the collector can reconcile the e2e path information. Ramesh proposed to cover the configuration aspect in the YANG model, Mickey pointed out that OCP SAI is the main forum today where telemetry configuration is being discussed. We decided to review the current SAI proposals first and decide the P4 Apps WG approach in the next meeting.
 
