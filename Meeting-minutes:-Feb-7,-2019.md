@@ -29,10 +29,6 @@ The P4 Apps WG has produced two specs and one model so far:
 
 JK pointed out that the Telemetry Report spec can be conceived also as 'in-band' telemetry (or in-network telemetry) since it is about generating telemetry reports directly from dataplane for per-pkt event. In that sense, the Telemetry Report spec can be renamed to something like 'INT-Report' spec, INT-R in short. A question for the group is whether to keep the INT definition as it is of today -- '**In-band** Network Telemetry' -- or should we change it to a broader definition such as '**In-Network** Telemetry'. We will resume the discussion in the next meeting.
 
-AIs:
-- send out INT v1.1.
-- freeze INT v2.0 feature set. (end of March).
-
 # Next Steps  
 * JK Lee will cut INT v1.1 from the current master.
 * Tentatively a longer meeting on Thursday February 28, 2019 to finalize the scope/term for INT, decide the WG approach for telemetry configuration, and to discuss details of Yang model.
