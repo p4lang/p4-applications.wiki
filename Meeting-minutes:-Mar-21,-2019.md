@@ -20,7 +20,7 @@ Here is the new nomenclature discussed by the group.
 * INT - Inband : Telemetry Instructions in the actual packet –  **INT-I**
   * INT - Inband Stack : Packet contains instructions as well as per hop metadata stacked over the path - **INT-IS**
   * INT - Inband Direct : Packet contains instructions, per hop metadata is sent directly to the collector from each node - **INT-ID**
-* INT - Clone: Telemetry Instructions in a cloned packet. Telemetry data is also collected in the clone. – **INT-C**
+* INT - Clone: Telemetry Instructions in a cloned packet. Telemetry data is also collected in the clone – **INT-C**
 
 ## Categorization table
 To categorize the variations and come up with the new nomenclature, we look at two dimensions of dataplane telemetry:
