@@ -34,7 +34,8 @@ To categorize the variations and come up with the new nomenclature, we look at t
 | in a cloned packet                                  | INT-C     | N/A       |
 
 # Next steps
-* Above changes will be incorporated into INT 2.0
+* Collect feedback and finalized on the namings
+* The naming changes will be incorporated into INT 2.0
 * Domain specific extensions also to be finalized for INT 2.0
 * No specific need from the community for INT 1.x, next version will be 2.0
 * Plan is for Barefoot and Cisco (Mickey and Ramesh) to open pull requests with above changes (pull request for domain specific extensions already exists), review at the next meeting on 4/11. We shall aim for finalizing these changes by the following meeting (4/25) and tag 2.0 before the P4 workshop on May 1.
