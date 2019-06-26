@@ -1,5 +1,9 @@
+### NOTE @ June 25th: the INT nomenclature captured below was a draft, different from the final version. We keep this draft version and meeting notes for the record. The final version will be shared in the mailing list.
+
+
 # Meeting Time and Location
 
+March 21, 2019
 10:00 am to 11:30 am PDT (GMT - 8), Barefoot Networks, 4750 Patrick Henry Dr, Santa Clara, CA 95054
 
 # Attendees
